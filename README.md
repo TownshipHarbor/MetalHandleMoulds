@@ -1,6 +1,6 @@
 # MetalHandleMoulds for Quest
 
-CGNik's MetalHandleMoulds v6, built for the Quest client. Moulds for the seven metal handles: six from the Standard Mould Press or as loot, the Knuckle Handle only as a temporary Hebios mould.
+CGNik's MetalHandleMoulds v6, built for the Quest client (his v7 is the same mod rebuilt for CustomRecipesAPI v11 and later). Moulds for the seven metal handles: six from the Standard Mould Press or as loot, the Knuckle Handle only as a temporary Hebios mould.
 
 Original: https://github.com/CG-Nik/MetalHandleMoulds
 
@@ -15,7 +15,9 @@ Headset, in the headset's Mods folder:
 - `MetalHandleMoulds.dll` (this build)
 - `CustomRecipesAPI.dll`, the Quest build of CGNik's CustomRecipesAPI
 
-Server: CGNik's own PC `MetalHandleMoulds.dll` v6 and `CustomRecipesAPI.dll` v10, as always. A Quest is never a server, so this build is the player side only.
+Server: CGNik's own PC `MetalHandleMoulds.dll` v7 and `CustomRecipesAPI.dll` v14. His v6 only runs on CustomRecipesAPI v10, and mods such as PotionBottleMould need v14. A Quest is never a server, so this build is the player side only.
+
+Use CustomRecipesAPI for Quest 1.2.1 or later on the headset: older builds can miss the Hebios press filter, so the Knuckle Handle won't go into the press.
 
 CGNik recommends Circl-NoE's EnoughIron too, so the handles aren't drawn as iron. Circl's Quest build of it (1.0.2-Q) is on the download board as Enough Iron!; the server runs Enough Iron 1.0.1.
 
